@@ -1,1 +1,65 @@
-[{"description":"野菜とお肉を煮込んだ定番のカレーです。","id":1,"ingredients":["玉ねぎ","にんじん","じゃがいも","豚肉","カレールー"],"time":40,"title":"カレーライス"},{"description":"ケチャップで炒める昔ながらのパスタです。","id":2,"ingredients":["スパゲッティ","玉ねぎ","ピーマン","ウインナー","ケチャップ"],"time":20,"title":"ナポリタンパスタ"},{"description":"卵で包んだケチャップライスです。","id":3,"ingredients":["ごはん","卵","鶏肉","玉ねぎ","ケチャップ"],"time":25,"title":"オムライス"},{"description":"豆腐とわかめの基本の味噌汁です。","id":4,"ingredients":["豆腐","わかめ","味噌","だし"],"time":10,"title":"味噌汁"},{"description":"新鮮な野菜のシンプルなサラダです。","id":5,"ingredients":["レタス","トマト","きゅうり","ドレッシング"],"time":5,"title":"グリーンサラダ"}]
+[
+    {
+        "description": "\u91ce\u83dc\u3068\u304a\u8089\u3092\u716e\u8fbc\u3093\u3060\u5b9a\u756a\u306e\u30ab\u30ec\u30fc\u3067\u3059\u3002",
+        "id": 1,
+        "ingredients": [
+            "\u7389\u306d\u304e",
+            "\u306b\u3093\u3058\u3093",
+            "\u3058\u3083\u304c\u3044\u3082",
+            "\u8c5a\u8089",
+            "\u30ab\u30ec\u30fc\u30eb\u30fc"
+        ],
+        "time": 40,
+        "title": "\u30ab\u30ec\u30fc\u30e9\u30a4\u30b9"
+    },
+    {
+        "description": "\u30b1\u30c1\u30e3\u30c3\u30d7\u3067\u7092\u3081\u308b\u6614\u306a\u304c\u3089\u306e\u30d1\u30b9\u30bf\u3067\u3059\u3002",
+        "id": 2,
+        "ingredients": [
+            "\u30b9\u30d1\u30b2\u30c3\u30c6\u30a3",
+            "\u7389\u306d\u304e",
+            "\u30d4\u30fc\u30de\u30f3",
+            "\u30a6\u30a4\u30f3\u30ca\u30fc",
+            "\u30b1\u30c1\u30e3\u30c3\u30d7"
+        ],
+        "time": 20,
+        "title": "\u30ca\u30dd\u30ea\u30bf\u30f3\u30d1\u30b9\u30bf"
+    },
+    {
+        "description": "\u5375\u3067\u5305\u3093\u3060\u30b1\u30c1\u30e3\u30c3\u30d7\u30e9\u30a4\u30b9\u3067\u3059\u3002",
+        "id": 3,
+        "ingredients": [
+            "\u3054\u306f\u3093",
+            "\u5375",
+            "\u9d8f\u8089",
+            "\u7389\u306d\u304e",
+            "\u30b1\u30c1\u30e3\u30c3\u30d7"
+        ],
+        "time": 25,
+        "title": "\u30aa\u30e0\u30e9\u30a4\u30b9"
+    },
+    {
+        "description": "\u8c46\u8150\u3068\u308f\u304b\u3081\u306e\u57fa\u672c\u306e\u5473\u564c\u6c41\u3067\u3059\u3002",
+        "id": 4,
+        "ingredients": [
+            "\u8c46\u8150",
+            "\u308f\u304b\u3081",
+            "\u5473\u564c",
+            "\u3060\u3057"
+        ],
+        "time": 10,
+        "title": "\u5473\u564c\u6c41"
+    },
+    {
+        "description": "\u65b0\u9bae\u306a\u91ce\u83dc\u306e\u30b7\u30f3\u30d7\u30eb\u306a\u30b5\u30e9\u30c0\u3067\u3059\u3002",
+        "id": 5,
+        "ingredients": [
+            "\u30ec\u30bf\u30b9",
+            "\u30c8\u30de\u30c8",
+            "\u304d\u3085\u3046\u308a",
+            "\u30c9\u30ec\u30c3\u30b7\u30f3\u30b0"
+        ],
+        "time": 5,
+        "title": "\u30b0\u30ea\u30fc\u30f3\u30b5\u30e9\u30c0"
+    }
+]
